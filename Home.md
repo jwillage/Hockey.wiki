@@ -1,1 +1,1 @@
-Welcome to the Hockey wiki!
+The *Hockey* repo contains code and analysis of NHL game data. The primary components are the play-by-play python script (**pbp.py**) that scrapes data from [NHL.com](http://www.nhl.com), and the **exploratory.R** file which creates event plots for games. 
