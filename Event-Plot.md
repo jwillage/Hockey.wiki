@@ -1,0 +1,22 @@
+##Event Plot
+
+The event plot script contains the `eventPlot` function. The function produces a 2-team time-series graph of the requested event(s) for a given game. The script also contains a color map containing each team's primary color, to use in the graph.
+
+###Arguments
+
+Argument | Description
+--- | ---
+**pbp.in** | The pbp file to analyze. Output from `pbp.py`
+**event** | Type of event. Possible values are the following: <table><tbody><tr><td>PSTR</td><td>Period start</td></tr><tr><td>FAC</td><td>Faceoff </td></tr><tr><td>HIT</td><td>Hit</td></tr><tr><td>STOP</td><td>Stoppage of play</td></tr><tr><td>MISS</td><td>Missed shot</td></tr><tr><td>GIVE</td><td>Giveaway</td></tr><tr><td>TAKE</td><td>Takeaway</td></tr><tr><td>SHOT</td><td>Shot on goal</td></tr><tr><td>BLOCK</td><td>Blocked shot</td></tr><tr><td>PEND</td><td>Period end</td></tr><tr><td>GEND</td><td>Game end</td></tr><tr><td>GOAL</td><td>Goal scored</td></tr><tr><td>PENL</td><td>Penalty assessed</td></tr></tbody></table>
+**strength** | The strength at which the play occured. Possible values are: `EV` (even strength), `SH` (primary team short handed), `PP` (primary team on power play). NHL.com does not differentiate in this variable between 1 man or 2 man advantages
+
+###Output
+
+The `eventPlot` function returns a time-series plot counting the `event` for each team. Dotted lines indicate when goals were scored. Following is a chunk of code calling `eventPlot` and the output.
+
+```{r}
+corsi <- c("SHOT", "MISS", "BLOCK", "GOAL")  
+eventPlot(pbp, corsi, "EV")
+```
+
+![Sample eventPlot()](https://github.com/jwillage/Hockey/blob/e5039a5ccb993475bcc769a1e98f53d393aed13b/img/2015_20783.png?raw=true)
