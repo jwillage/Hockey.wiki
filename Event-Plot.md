@@ -1,5 +1,3 @@
-##Event Plot
-
 The event plot script contains the `eventPlot` function. The function produces a 2-team time-series graph of the requested event(s) for a given game. The script also contains a color map containing each team's primary color, to use in the graph.
 
 ###Arguments
