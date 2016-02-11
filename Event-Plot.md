@@ -17,4 +17,4 @@ corsi <- c("SHOT", "MISS", "BLOCK", "GOAL")
 eventPlot(pbp, corsi, "EV")
 ```
 
-![Sample eventPlot()](https://github.com/jwillage/Hockey/blob/e5039a5ccb993475bcc769a1e98f53d393aed13b/img/2015_20783.png?raw=true)
+![Sample eventPlot()](https://github.com/jwillage/Hockey/blob/master/img/2015_20783.png?raw=true)
