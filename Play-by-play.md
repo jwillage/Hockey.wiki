@@ -1,4 +1,3 @@
-##Play By Play (pbp.py)
 pbp.py scrapes the play by play (pbp) data from NHL.com's HTML report. The data is written out to a file, with each line containing details such as time, event type, primary and secondary team and player, shot type and distance, penalty type and drawing player, etc. Output is written in a standardized format that can be further consumed by a database, BI/discovery tool, or scripts.
 
 ###Arguments
