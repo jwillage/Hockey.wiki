@@ -8,12 +8,12 @@ Argument | Description
 **gameID** | The NHL-assigned id for that game in the season. This can be found on the NHL site in the last part of any link to that game (usually after the season number). From a Game Recap page, all of the Official Game Report links end in gameID. Regular season game IDs are `20000` through `21230`. 
 
 ###Output
-The output is a structured, comma-separated file, named \<season>_\<gameID>_pbp.csv. The first row is the column headings.
+The output consists of two files. First is the actual play by play file: a structured, comma-separated file, named `<season>_<gameID>.pbp`. The first row is the column headings. The second file is an `.info` file, it contains a single row with game info.
+
+**pbp**  
 
 Column | Description
 --- | ---
-**season** | The begining year of the game's season. See the `season` argument for details.
-**gameID** | The gameID for the game. See the `gameID` argument for details. This is used in conjunction with the `season` to join various files that make up a game (roster, shifts, etc).
 **totalElapsed** | Total game time elapsed
 **id** | A unique identifier tied to the sequence of events for each play of the game. This value is the same as the NHL pbp '#' column. 
 **period** | Period the play occured
@@ -34,6 +34,17 @@ Column | Description
 **penTime** | Time served for penalty
 **firstAssist** | Player with the primary assist of the goal, if one exists
 **secondAssist** | Player with the secondary assist of the goal, if one exists
+
+**info**
+
+Column | Description
+--- | ---
+**season** | The begining year of the game's season. See the `season` argument for details.
+**gameID** | The gameID for the game. See the `gameID` argument for details. This is used in conjunction with the `season` to join various files that make up a game (roster, shifts, etc).
+**date** | Quoted string with the date the game was played
+**home** | Home team
+**away** | away team
+
 
 ###To Do
 * Implement default arguments for testing purposes, or gracefully return error
