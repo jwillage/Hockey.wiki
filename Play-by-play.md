@@ -47,7 +47,6 @@ Column | Description
 
 
 ###To Do
-* Implement default arguments for testing purposes, or gracefully return error
 * Add support for multi-word penalties and majors, game misconducts (30224)
 * Add support for penalty shot
 * Fix multi-word stoppages
