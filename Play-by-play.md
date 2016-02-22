@@ -4,7 +4,7 @@ pbp.py scrapes the play by play (pbp) data from NHL.com's HTML report. The data 
 
 Argument | Description
 --- | ---
-**season** | The begining year of the season. For instance, a game that occurs on December 1, 2014 would have season `2014`. A game that occurs on March 1, 2015 would have season `2014`, as it is part of the 2014-2015 season.
+**season** | The beginning year of the season. For instance, a game that occurs on December 1, 2014 would have season `2014`. A game that occurs on March 1, 2015 would have season `2014`, as it is part of the 2014-2015 season.
 **gameID** | The NHL-assigned id for that game in the season. This can be found on the NHL site in the last part of any link to that game (usually after the season number). From a Game Recap page, all of the Official Game Report links end in gameID. Regular season game IDs are `20000` through `21230`. 
 
 ###Output
@@ -48,7 +48,9 @@ Column | Description
 
 ###To Do
 * Implement default arguments for testing purposes, or gracefully return error
-* Add support for multi-word penalties and majors
+* Add support for multi-word penalties and majors, game misconducts (30224)
 * Add support for penalty shot
 * Fix multi-word stoppages
-
+* Perform single/multi-word logic at beginning of loop
+* Fix FAC losing home team, for 2014 30224 317 (`append(splitList[splitList.index('vs') + 1])`)  
+* Add support for multi-word stoppages, can stoppage be grouped in with GEND?
