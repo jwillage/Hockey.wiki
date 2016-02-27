@@ -15,7 +15,7 @@ The `eventPlot` function returns a time-series plot counting the `event` for eac
 
 ```{r}
 corsi <- c("SHOT", "MISS", "BLOCK", "GOAL")  
-eventPlot(pbp, corsi, "EV")
+eventPlot(pbp, "CORSI", "EV", show.pen = TRUE)
 ```
 
-![Sample eventPlot()](https://github.com/jwillage/Hockey/blob/master/img/2015_20783.png?raw=true)
+![Sample eventPlot()](https://github.com/jwillage/Hockey/blob/master/img/2015_20832.png?raw=true)
